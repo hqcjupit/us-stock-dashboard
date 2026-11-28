@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28 07:21",
+  "updatedAt": "2026-11-29 07:10",
   "sentiment": {
     "score": 39,
     "label": "恐惧",
@@ -110,39 +110,39 @@
   ],
   "hotStocks": [
     {
-      "code": "ANT",
-      "name": "Anthropic, PBC",
-      "basePrice": 91.88,
-      "baseChg": 10.98,
-      "why": "Yahoo 美股热搜第 1 名，最新 $91.88，当日 +10.98%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "BTC-USD",
+      "name": "Bitcoin USD",
+      "basePrice": 59357.09,
+      "baseChg": -0.84,
+      "why": "Yahoo 美股热搜第 1 名，最新 $59357.09，当日 -0.84%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SNDK",
-      "name": "闪迪",
-      "basePrice": 85.36,
-      "baseChg": 15.96,
-      "why": "Yahoo 美股热搜第 2 名，最新 $85.36，当日 +15.96%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "ETH-USD",
+      "name": "Ethereum USD",
+      "basePrice": 1646.31,
+      "baseChg": -0.87,
+      "why": "Yahoo 美股热搜第 2 名，最新 $1646.31，当日 -0.87%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "TSLA",
-      "name": "特斯拉",
-      "basePrice": 400,
-      "baseChg": 5.22,
-      "why": "Yahoo 美股热搜第 3 名，最新 $400.00，当日 +5.22%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "XRP-USD",
+      "name": "XRP USD",
+      "basePrice": 0.94,
+      "baseChg": -0.91,
+      "why": "Yahoo 美股热搜第 3 名，最新 $0.94，当日 -0.91%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "LAES",
-      "name": "SEALSQ Corp",
-      "basePrice": 1.37,
-      "baseChg": 28.04,
-      "why": "Yahoo 美股热搜第 4 名，最新 $1.37，当日 +28.04%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SHAZ",
+      "name": "SharonAI Holdings, Inc.",
+      "basePrice": 17.28,
+      "baseChg": 3.41,
+      "why": "Yahoo 美股热搜第 4 名，最新 $17.28，当日 +3.41%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "AMZN",
-      "name": "亚马逊",
-      "basePrice": 254.12,
-      "baseChg": 3.96,
-      "why": "Yahoo 美股热搜第 5 名，最新 $254.12，当日 +3.96%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "DJT",
+      "name": "Trump Media & Technology Group ",
+      "basePrice": 3.96,
+      "baseChg": 8.49,
+      "why": "Yahoo 美股热搜第 5 名，最新 $3.96，当日 +8.49%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -158,8 +158,8 @@
     },
     {
       "id": "dxy",
-      "value": "104.01",
-      "change": "+0.34%（较前一交易日）"
+      "value": "104.03",
+      "change": "+0.02%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -188,8 +188,8 @@
     },
     {
       "id": "btc",
-      "value": "$59,730",
-      "change": "-1.26%（较前一交易日）"
+      "value": "$59,357",
+      "change": "-0.84%（较前一交易日）"
     }
   ]
 }
