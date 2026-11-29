@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 07:10",
+  "updatedAt": "2026-11-30 07:13",
   "sentiment": {
     "score": 39,
     "label": "恐惧",
@@ -110,39 +110,32 @@
   ],
   "hotStocks": [
     {
-      "code": "BTC-USD",
-      "name": "Bitcoin USD",
-      "basePrice": 59357.09,
-      "baseChg": -0.84,
-      "why": "Yahoo 美股热搜第 1 名，最新 $59357.09，当日 -0.84%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "ANT",
+      "name": "Anthropic, PBC",
+      "basePrice": 91.88,
+      "baseChg": 10.98,
+      "why": "Yahoo 美股热搜第 1 名，最新 $91.88，当日 +10.98%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "ETH-USD",
-      "name": "Ethereum USD",
-      "basePrice": 1646.31,
-      "baseChg": -0.87,
-      "why": "Yahoo 美股热搜第 2 名，最新 $1646.31，当日 -0.87%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "NVDA",
+      "name": "英伟达",
+      "basePrice": 150.49,
+      "baseChg": 0.8,
+      "why": "Yahoo 美股热搜第 2 名，最新 $150.49，当日 +0.80%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "XRP-USD",
-      "name": "XRP USD",
-      "basePrice": 0.94,
-      "baseChg": -0.91,
-      "why": "Yahoo 美股热搜第 3 名，最新 $0.94，当日 -0.91%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
-    },
-    {
-      "code": "SHAZ",
-      "name": "SharonAI Holdings, Inc.",
-      "basePrice": 17.28,
-      "baseChg": 3.41,
-      "why": "Yahoo 美股热搜第 4 名，最新 $17.28，当日 +3.41%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "NBIS",
+      "name": "Nebius",
+      "basePrice": 89.46,
+      "baseChg": 5.26,
+      "why": "Yahoo 美股热搜第 3 名，最新 $89.46，当日 +5.26%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
       "code": "DJT",
       "name": "Trump Media & Technology Group ",
       "basePrice": 3.96,
       "baseChg": 8.49,
-      "why": "Yahoo 美股热搜第 5 名，最新 $3.96，当日 +8.49%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "why": "Yahoo 美股热搜第 4 名，最新 $3.96，当日 +8.49%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -158,8 +151,8 @@
     },
     {
       "id": "dxy",
-      "value": "104.03",
-      "change": "+0.02%（较前一交易日）"
+      "value": "104.00",
+      "change": "-0.01%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -188,8 +181,8 @@
     },
     {
       "id": "btc",
-      "value": "$59,357",
-      "change": "-0.84%（较前一交易日）"
+      "value": "$58,855",
+      "change": "-0.78%（较前一交易日）"
     }
   ]
 }
