@@ -1,188 +1,190 @@
 {
-  "updatedAt": "2026-11-30 07:13",
+  "updatedAt": "2026-12-01 07:29",
   "sentiment": {
-    "score": 39,
+    "score": 40,
     "label": "恐惧",
     "parts": [
       {
         "label": "指数动能",
-        "score": 28,
-        "raw": "SPY 较 125 日均线 -3.58%"
+        "score": 32,
+        "raw": "SPY 较 125 日均线 -2.94%"
       },
       {
         "label": "板块宽度",
-        "score": 100,
-        "raw": "11 个行业 ETF 中 11 个上涨"
+        "score": 45,
+        "raw": "11 个行业 ETF 中 5 个上涨"
       },
       {
         "label": "波动率",
-        "score": 41,
-        "raw": "VIX 23.81"
+        "score": 50,
+        "raw": "VIX 21.96"
       },
       {
         "label": "避险需求",
-        "score": 14,
-        "raw": "SPY 与 IEF 近 20 日相对收益 -5.78%"
+        "score": 32,
+        "raw": "SPY 与 IEF 近 20 日相对收益 -2.88%"
       },
       {
         "label": "信用需求",
-        "score": 33,
-        "raw": "HYG 与 IEF 近 20 日相对收益 -1.70%"
-      },
-      {
-        "label": "指数动量",
-        "score": 16,
-        "raw": "标普500 近 20 日 -5.48%"
+        "score": 41,
+        "raw": "HYG 与 IEF 近 20 日相对收益 -0.90%"
       }
     ]
   },
   "ust2y": {
-    "date": "2026-11-25",
-    "value": 4.61
+    "date": "2026-11-27",
+    "value": 4.69
   },
   "sectors": [
     {
       "sym": "XLK",
       "zh": "科技",
-      "chgPct": 2.8,
-      "price": 160.15
+      "chgPct": 1.06,
+      "price": 161.85
     },
     {
       "sym": "XLC",
       "zh": "通信服务",
-      "chgPct": 1.99,
-      "price": 107.48
+      "chgPct": 1.66,
+      "price": 109.26
     },
     {
       "sym": "XLY",
       "zh": "可选消费",
-      "chgPct": 2.11,
-      "price": 119.97
+      "chgPct": 0.27,
+      "price": 120.29
     },
     {
       "sym": "XLP",
       "zh": "必需消费",
-      "chgPct": 0.41,
-      "price": 92.68
+      "chgPct": -1.59,
+      "price": 91.21
     },
     {
       "sym": "XLB",
       "zh": "材料",
-      "chgPct": 1.84,
-      "price": 52.15
+      "chgPct": -0.59,
+      "price": 51.84
     },
     {
       "sym": "XLE",
       "zh": "能源",
-      "chgPct": 1.26,
-      "price": 61.67
+      "chgPct": 0.89,
+      "price": 62.22
     },
     {
       "sym": "XLF",
       "zh": "金融",
-      "chgPct": 1.15,
-      "price": 57.16
+      "chgPct": -0.51,
+      "price": 56.87
     },
     {
       "sym": "XLV",
       "zh": "医疗",
-      "chgPct": 0.28,
-      "price": 184.2
+      "chgPct": -0.49,
+      "price": 183.3
     },
     {
       "sym": "XLI",
       "zh": "工业",
-      "chgPct": 1.6,
-      "price": 165.56
+      "chgPct": 0.84,
+      "price": 166.95
     },
     {
       "sym": "XLU",
       "zh": "公用事业",
-      "chgPct": 0.28,
-      "price": 43.73
+      "chgPct": -0.39,
+      "price": 43.56
     },
     {
       "sym": "XLRE",
       "zh": "房地产",
-      "chgPct": 0.64,
-      "price": 44.14
+      "chgPct": -1.02,
+      "price": 43.69
     }
   ],
   "hotStocks": [
     {
-      "code": "ANT",
-      "name": "Anthropic, PBC",
-      "basePrice": 91.88,
-      "baseChg": 10.98,
-      "why": "Yahoo 美股热搜第 1 名，最新 $91.88，当日 +10.98%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "BE",
+      "name": "Bloom Energy Corporation",
+      "basePrice": 192.42,
+      "baseChg": 18.04,
+      "why": "Yahoo 美股热搜第 1 名，最新 $192.42，当日 +18.04%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "NVDA",
-      "name": "英伟达",
-      "basePrice": 150.49,
-      "baseChg": 0.8,
-      "why": "Yahoo 美股热搜第 2 名，最新 $150.49，当日 +0.80%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "GOOG",
+      "name": "谷歌",
+      "basePrice": 291.78,
+      "baseChg": 7.1,
+      "why": "Yahoo 美股热搜第 2 名，最新 $291.78，当日 +7.10%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "NBIS",
-      "name": "Nebius",
-      "basePrice": 89.46,
-      "baseChg": 5.26,
-      "why": "Yahoo 美股热搜第 3 名，最新 $89.46，当日 +5.26%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "RBRK",
+      "name": "Rubrik, Inc.",
+      "basePrice": 116.73,
+      "baseChg": 3.4,
+      "why": "Yahoo 美股热搜第 3 名，最新 $116.73，当日 +3.40%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "DJT",
-      "name": "Trump Media & Technology Group ",
-      "basePrice": 3.96,
-      "baseChg": 8.49,
-      "why": "Yahoo 美股热搜第 4 名，最新 $3.96，当日 +8.49%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SMMT",
+      "name": "Summit Therapeutics Inc.",
+      "basePrice": 20.41,
+      "baseChg": 92,
+      "why": "Yahoo 美股热搜第 4 名，最新 $20.41，当日 +92.00%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+    },
+    {
+      "code": "GOOGL",
+      "name": "谷歌",
+      "basePrice": 295.16,
+      "baseChg": 7.35,
+      "why": "Yahoo 美股热搜第 5 名，最新 $295.16，当日 +7.35%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
     {
       "id": "tnx",
-      "value": "4.936%",
-      "change": "+8.8bp（较前一交易日）"
+      "value": "4.923%",
+      "change": "-1.3bp（较前一交易日）"
     },
     {
       "id": "tyx",
-      "value": "5.325%",
-      "change": "+9.0bp（较前一交易日）"
+      "value": "5.301%",
+      "change": "-2.4bp（较前一交易日）"
     },
     {
       "id": "dxy",
-      "value": "104.00",
-      "change": "-0.01%（较前一交易日）"
+      "value": "104.42",
+      "change": "+0.39%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
-      "value": "+0.33%",
-      "change": "曲线未倒挂 · 10Y 4.94% − 2Y 4.61%"
+      "value": "+0.23%",
+      "change": "曲线未倒挂 · 10Y 4.92% − 2Y 4.69%"
     },
     {
       "id": "ust2y",
-      "value": "4.61%",
-      "change": "FRED 公布日 2026-11-25"
+      "value": "4.69%",
+      "change": "FRED 公布日 2026-11-27"
     },
     {
       "id": "cugold",
-      "value": "0.00153",
-      "change": "铜 $5.60 / 金 $3669"
+      "value": "0.00152",
+      "change": "铜 $5.58 / 金 $3659"
     },
     {
       "id": "wti",
-      "value": "$83.08",
-      "change": "-0.72%（较前一交易日）"
+      "value": "$82.43",
+      "change": "+0.04%（较前一交易日）"
     },
     {
       "id": "gold",
-      "value": "$3668.50",
-      "change": "+2.92%（较前一交易日）"
+      "value": "$3659.10",
+      "change": "-0.18%（较前一交易日）"
     },
     {
       "id": "btc",
-      "value": "$58,855",
-      "change": "-0.78%（较前一交易日）"
+      "value": "$59,533",
+      "change": "-0.68%（较前一交易日）"
     }
   ]
 }
