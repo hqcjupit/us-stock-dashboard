@@ -1,20 +1,5 @@
 [
   {
-    "kind": "earnings",
-    "title": "CRM Salesforce, Inc. 财报",
-    "ts": 1796212800000,
-    "timeNote": "盘后",
-    "forecast": "每股预期 $2.41",
-    "previous": "去年同期 $2.66",
-    "source": "Nasdaq 财报日历",
-    "url": "https://www.nasdaq.com/market-activity/stocks/crm",
-    "zh": "CRM Salesforce, Inc. 财报",
-    "why": "财报里的营收、利润与管理层指引是可核对的硬信息，公布后可与市场预期直接比对；在此之前不宜把单季数字外推成趋势。",
-    "dateLabel": "12/02",
-    "weekday": "周三",
-    "timeLabel": "盘后"
-  },
-  {
     "kind": "macro",
     "title": "ISM Services PMI",
     "impact": "Medium",
@@ -73,5 +58,20 @@
     "dateLabel": "12/04",
     "weekday": "周五",
     "timeLabel": "21:30"
+  },
+  {
+    "kind": "macro",
+    "title": "Prelim UoM Consumer Sentiment",
+    "impact": "Medium",
+    "ts": 1796396400000,
+    "forecast": "53.4",
+    "previous": "51.0",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/53-us-prelim-uom-consumer-sentiment",
+    "zh": "密歇根大学消费者信心初值",
+    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
+    "dateLabel": "12/04",
+    "weekday": "周五",
+    "timeLabel": "23:00"
   }
 ]
