@@ -834,7 +834,7 @@ a { color:var(--accent); text-decoration:none; }
   <div class="module-body">
     <div class="highlight-card">
       <div class="label">一句话</div>
-      <p id="pulse-oneline">2026-12-03 收盘：标普500 7,405.98（+0.06%），纳斯达克 24,773.02（+0.34%），道琼斯 51,156.87（-0.20%）。<br>以上为每日自动刷新的收盘行情快照；本次解读生成未成功，下次每日任务会自动重试。</p>
+      <p id="pulse-oneline">2026-12-04 收盘：标普500 7,297.07（-1.47%），纳斯达克 24,186.78（-2.37%），道琼斯 50,760.79（-0.77%）。<br>以上为每日自动刷新的收盘行情快照；本次解读生成未成功，下次每日任务会自动重试。</p>
     </div>
 
     <h4 style="font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-light);margin-bottom:10px;">三大指数</h4>
@@ -843,19 +843,19 @@ a { color:var(--accent); text-decoration:none; }
         <div class="name">标普500 <span class="small muted">S&amp;P 500</span></div>
         <div class="value" id="sp500-value">7,376.86</div>
         <div class="change up" id="sp500-change">+0.31%</div>
-        <div class="note" id="sp500-note">标普500收于 7,405.98，当日 +0.06%。点评待接入 LLM 后生成。</div>
+        <div class="note" id="sp500-note">标普500收于 7,297.07，当日 -1.47%。点评待接入 LLM 后生成。</div>
       </div>
       <div class="index-card">
         <div class="name">纳斯达克 <span class="small muted">NASDAQ</span></div>
         <div class="value" id="nasdaq-value">24,579.42</div>
         <div class="change up" id="nasdaq-change">+1.09%</div>
-        <div class="note" id="nasdaq-note">纳斯达克收于 24,773.02，当日 +0.34%。点评待接入 LLM 后生成。</div>
+        <div class="note" id="nasdaq-note">纳斯达克收于 24,186.78，当日 -2.37%。点评待接入 LLM 后生成。</div>
       </div>
       <div class="index-card">
         <div class="name">道琼斯 <span class="small muted">Dow Jones</span></div>
         <div class="value" id="dow-value">51,285.73</div>
         <div class="change down" id="dow-change">-0.46%</div>
-        <div class="note" id="dow-note">道琼斯收于 51,156.87，当日 -0.20%。点评待接入 LLM 后生成。</div>
+        <div class="note" id="dow-note">道琼斯收于 50,760.79，当日 -0.77%。点评待接入 LLM 后生成。</div>
       </div>
     </div>
 
@@ -868,16 +868,16 @@ a { color:var(--accent); text-decoration:none; }
         </div>
         <div class="gauge"><div class="gauge-pointer" id="vix-pointer" style="left:78%"></div></div>
         <div class="gauge-labels"><span>恐慌</span><span>中性</span><span>麻木</span></div>
-        <div class="explain" id="vix-explain">VIX 报 18.46，当日 +0.44%。它衡量买保险的成本，数值越高代表市场越紧张；20 以下通常视为警报缓解。</div>
+        <div class="explain" id="vix-explain">VIX 报 21.67，当日 +17.39%。它衡量买保险的成本，数值越高代表市场越紧张；20 以下通常视为警报缓解。</div>
       </div>
       <div class="sentiment-card">
         <div class="top">
           <span class="label">市场情绪综合分 <span class="muted small">（0=恐惧，100=贪婪；本看板计算）</span></span>
-          <span class="value down" id="fg-value">45</span>
+          <span class="value down" id="fg-value">46</span>
         </div>
-        <div class="gauge"><div class="gauge-pointer" id="fg-pointer" style="left:45%"></div></div>
+        <div class="gauge"><div class="gauge-pointer" id="fg-pointer" style="left:46%"></div></div>
         <div class="gauge-labels"><span>恐惧</span><span>中性</span><span>贪婪</span></div>
-        <div class="explain" id="fg-explain">市场情绪综合分 45（中性），由 6 项公开行情分项等权计算，更新于 2026-12-04 08:12（北京时间）。分项得分：指数动能 37、板块宽度 55、波动率 68、避险需求 36、信用需求 49、指数动量 27。口径：SPY 较 125 日均线 -2.08%；11 个行业 ETF 中 6 个上涨；VIX 18.46；SPY 与 IEF 近 20 日相对收益 -2.22%；HYG 与 IEF 近 20 日相对收益 -0.15%；标普500 近 20 日 -3.68%。本分数由本看板基于 Yahoo Finance 行情自行计算，非 CNN 官方 Fear &amp; Greed 指数（其公开接口已下线）。</div>
+        <div class="explain" id="fg-explain">市场情绪综合分 46（中性），由 6 项公开行情分项等权计算，更新于 2026-12-05 07:22（北京时间）。分项得分：指数动能 28、板块宽度 45、波动率 52、避险需求 53、信用需求 50、指数动量 45。口径：SPY 较 125 日均线 -3.54%；11 个行业 ETF 中 5 个上涨；VIX 21.67；SPY 与 IEF 近 20 日相对收益 +0.51%；HYG 与 IEF 近 20 日相对收益 -0.02%；标普500 近 20 日 -0.77%。本分数由本看板基于 Yahoo Finance 行情自行计算，非 CNN 官方 Fear &amp; Greed 指数（其公开接口已下线）。</div>
       </div>
     </div>
 
@@ -898,27 +898,27 @@ a { color:var(--accent); text-decoration:none; }
   </div>
   <div class="module-body" id="m2-body">
     <!-- BEGIN:DYNAMIC_EVENTS -->
-    <div class="module-update">自动更新于 2026-12-04 08:12（北京时间）· 新闻取自 Google News / CNBC / WSJ 公开 RSS，点击原文链接可核对</div>
+    <div class="module-update">自动更新于 2026-12-05 07:22（北京时间）· 新闻取自 Google News / CNBC / WSJ 公开 RSS，点击原文链接可核对</div>
 
     <div class="event-card">
-      <div class="event-title">1. AI shopping agents surge in popularity, but Black Friday sal</div>
-      <div class="event-row"><span class="ev-label">发生了什么：</span>据 CNBC 报道：AI shopping agents surge in popularity, but Black Friday sales were largely a dud<span class="dim">（来源：CNBC · 12/4 04:11）</span></div>
+      <div class="event-title">1. Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wr</div>
+      <div class="event-row"><span class="ev-label">发生了什么：</span>据 Bloomberg.com 报道：Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap<span class="dim">（来源：Bloomberg.com · 12/5 05:58）</span></div>
       <div class="event-row"><span class="ev-label">所以呢：</span>报道未提供更多可核对细节；建议点开原文查看全文，并以官方数据或公司公告为准。</div>
-      <div class="event-row dim"><a href="https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html" target="_blank" rel="noopener">阅读原文核对 ↗</a> · 原标题：AI shopping agents surge in popularity, but Black Friday sales were largely a dud</div>
+      <div class="event-row dim"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5" target="_blank" rel="noopener">阅读原文核对 ↗</a> · 原标题：Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap</div>
     </div>
 
     <div class="event-card">
-      <div class="event-title">2. Wall Street ends mixed after US senators grill Nvidia CEO</div>
-      <div class="event-row"><span class="ev-label">发生了什么：</span>据 Reuters 报道：Wall Street ends mixed after US senators grill Nvidia CEO<span class="dim">（来源：Reuters · 12/4 08:07）</span></div>
+      <div class="event-title">2. Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN </div>
+      <div class="event-row"><span class="ev-label">发生了什么：</span>据 Yahoo Finance 报道：Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms<span class="dim">（来源：Yahoo Finance · 12/4 18:49）</span></div>
       <div class="event-row"><span class="ev-label">所以呢：</span>报道未提供更多可核对细节；建议点开原文查看全文，并以官方数据或公司公告为准。</div>
-      <div class="event-row dim"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5" target="_blank" rel="noopener">阅读原文核对 ↗</a> · 原标题：Wall Street ends mixed after US senators grill Nvidia CEO</div>
+      <div class="event-row dim"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQOF9qZnZCdGxWOHZOOWsyRExvWkYyTjI3bzZyQ0E0X1c4Y082bnpNZ2h2dDJocUhVZlFFTkU1Zk9GbGg1N2NMOWNKRzV6U2I2ME0xazEwTUJraDdMRUh4b3JtSzJXMGNhWG9hRF9qdHVhSDJkamF6aWhQVlRpVzAzamdDZzVpdE1YSDNEU1pJS1FubTBtMnZCbg?oc=5" target="_blank" rel="noopener">阅读原文核对 ↗</a> · 原标题：Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms</div>
     </div>
 
     <div class="event-card">
-      <div class="event-title">3. U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony</div>
-      <div class="event-row"><span class="ev-label">发生了什么：</span>据 WSJ 报道：U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony<span class="dim">（来源：WSJ · 12/4 05:54）</span></div>
+      <div class="event-title">3. US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin</div>
+      <div class="event-row"><span class="ev-label">发生了什么：</span>据 Yahoo Finance 报道：US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street<span class="dim">（来源：Yahoo Finance · 12/4 17:42）</span></div>
       <div class="event-row"><span class="ev-label">所以呢：</span>报道未提供更多可核对细节；建议点开原文查看全文，并以官方数据或公司公告为准。</div>
-      <div class="event-row dim"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5" target="_blank" rel="noopener">阅读原文核对 ↗</a> · 原标题：U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony</div>
+      <div class="event-row dim"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdCb2lwVW1OV0xZbzg4aEJpWVpURXNKTFE1bk0zcE5PMEMyUzlNbE1USm5YOXZ1aHUyYzBHckN6QVk5YnlXd3VkV194ZHF2LXd1akp4Zkk4aWR1ejYwVXNaemdkUllWRDhvdk5acjlqaVVQdTFUUDRkMDNVNUN1bUU4X3pjSElFUkFzUlhXdVcxOEtRdm81TA?oc=5" target="_blank" rel="noopener">阅读原文核对 ↗</a> · 原标题：US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street</div>
     </div>
     <!-- END:DYNAMIC_EVENTS -->
 
@@ -936,34 +936,34 @@ a { color:var(--accent); text-decoration:none; }
   </div>
   <div class="module-body">
     <!-- BEGIN:DYNAMIC_THEME -->
-    <div class="module-update">自动更新于 2026-12-04 08:12（北京时间）· 板块涨跌取自 11 只 SPDR 行业 ETF（Yahoo Finance），主线与点评基于当日真实数字生成</div>
+    <div class="module-update">自动更新于 2026-12-05 07:22（北京时间）· 板块涨跌取自 11 只 SPDR 行业 ETF（Yahoo Finance），主线与点评基于当日真实数字生成</div>
 
     <div class="theme-box">
       <strong>主线：行业分化。</strong><br>
-      11 个行业 ETF 中 6 涨 5 跌，领涨 科技 +1.84%，相对落后 通信服务 -1.75%；数字全部来自当日 ETF 行情，热搜个股见下方榜单。
+      11 个行业 ETF 中 5 涨 6 跌，领涨 医疗 +1.57%，相对落后 科技 -3.76%；数字全部来自当日 ETF 行情，热搜个股见下方榜单。
     </div>
 
     <div class="sector-grid">
       <div class="sector-col">
         <h4>领涨板块</h4>
         <div class="sector-item gain">
-          <span class="s-name">科技 <span class="small muted">当日 +1.84%，在 11 个行业 ETF 中相对靠前。</span></span>
-          <span class="s-pct up">+1.84%</span>
+          <span class="s-name">医疗 <span class="small muted">当日 +1.57%，在 11 个行业 ETF 中相对靠前。</span></span>
+          <span class="s-pct up">+1.57%</span>
         </div>
         <div class="sector-item gain">
-          <span class="s-name">材料 <span class="small muted">当日 +1.24%，在 11 个行业 ETF 中相对靠前。</span></span>
-          <span class="s-pct up">+1.24%</span>
+          <span class="s-name">房地产 <span class="small muted">当日 +1.07%，在 11 个行业 ETF 中相对靠前。</span></span>
+          <span class="s-pct up">+1.07%</span>
         </div>
       </div>
       <div class="sector-col">
         <h4>领跌板块</h4>
         <div class="sector-item loss">
-          <span class="s-name">通信服务 <span class="small muted">当日 -1.75%，在 11 个行业 ETF 中相对靠后。</span></span>
-          <span class="s-pct down">-1.75%</span>
+          <span class="s-name">科技 <span class="small muted">当日 -3.76%，在 11 个行业 ETF 中相对靠后。</span></span>
+          <span class="s-pct down">-3.76%</span>
         </div>
         <div class="sector-item loss">
-          <span class="s-name">能源 <span class="small muted">当日 -1.27%，在 11 个行业 ETF 中相对靠后。</span></span>
-          <span class="s-pct down">-1.27%</span>
+          <span class="s-name">工业 <span class="small muted">当日 -0.96%，在 11 个行业 ETF 中相对靠后。</span></span>
+          <span class="s-pct down">-0.96%</span>
         </div>
       </div>
     </div>
@@ -976,7 +976,7 @@ a { color:var(--accent); text-decoration:none; }
     <div class="tip-box">
       <h4>两个提醒</h4>
       <ul>
-        <li>板块宽度是 6/11：上涨行业占比只能说明当日的普涨/分化程度，可连续观察几日是否延续，不能单独当作方向信号。</li>
+        <li>板块宽度是 5/11：上涨行业占比只能说明当日的普涨/分化程度，可连续观察几日是否延续，不能单独当作方向信号。</li>
         <li>05 模块列出了未来一周的经济数据与知名公司财报日程；公布后可回来核对本页的利率、商品与板块数字是否发生变化。</li>
       </ul>
     </div>
@@ -1020,46 +1020,22 @@ a { color:var(--accent); text-decoration:none; }
   </div>
   <div class="module-body" id="m5-body">
     <!-- BEGIN:DYNAMIC_CALENDAR -->
-    <div class="module-update">自动更新于 2026-12-04 08:12（北京时间）· 日程取自 ForexFactory 经济日历（原始时间为 GMT，已换算北京时间）与 Nasdaq 财报日历</div>
+    <div class="module-update">自动更新于 2026-12-05 07:22（北京时间）· 日程取自 ForexFactory 经济日历（原始时间为 GMT，已换算北京时间）与 Nasdaq 财报日历</div>
 
     <ul class="cal-list">
-      <li class="cal-item">
-        <div class="cal-date"><div class="monthday">12/04</div><span class="weekday">周五 21:30</span></div>
-        <div class="cal-content">
-          <div class="cal-title">Average Hourly Earnings m/m</div>
-          <div class="cal-desc">日历数据：0.3% · 0.4% · 原始条目：Average Hourly Earnings m/m</div>
-          <div class="cal-impact"><strong>所以呢：</strong>这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。<span class="dim">（来源：ForexFactory 经济日历）</span></div>
-        </div>
-      </li>
-      <li class="cal-item">
-        <div class="cal-date"><div class="monthday">12/04</div><span class="weekday">周五 21:30</span></div>
-        <div class="cal-content">
-          <div class="cal-title">Non-Farm Employment Change</div>
-          <div class="cal-desc">日历数据：92K · 165K · 原始条目：Non-Farm Employment Change</div>
-          <div class="cal-impact"><strong>所以呢：</strong>就业数据反映劳动力市场松紧，是判断政策取向的重要输入；公布后可比对预期、前值与后续修正。<span class="dim">（来源：ForexFactory 经济日历）</span></div>
-        </div>
-      </li>
-      <li class="cal-item">
-        <div class="cal-date"><div class="monthday">12/04</div><span class="weekday">周五 21:30</span></div>
-        <div class="cal-content">
-          <div class="cal-title">失业率</div>
-          <div class="cal-desc">日历数据：4.1% · 4.1% · 原始条目：Unemployment Rate</div>
-          <div class="cal-impact"><strong>所以呢：</strong>就业数据反映劳动力市场松紧，是判断政策取向的重要输入；公布后可比对预期、前值与后续修正。<span class="dim">（来源：ForexFactory 经济日历）</span></div>
-        </div>
-      </li>
-      <li class="cal-item">
-        <div class="cal-date"><div class="monthday">12/04</div><span class="weekday">周五 23:00</span></div>
-        <div class="cal-content">
-          <div class="cal-title">密歇根大学消费者信心初值</div>
-          <div class="cal-desc">日历数据：53.4 · 51.0 · 原始条目：Prelim UoM Consumer Sentiment</div>
-          <div class="cal-impact"><strong>所以呢：</strong>这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。<span class="dim">（来源：ForexFactory 经济日历）</span></div>
-        </div>
-      </li>
       <li class="cal-item">
         <div class="cal-date"><div class="monthday">12/09</div><span class="weekday">周三 盘后</span></div>
         <div class="cal-content">
           <div class="cal-title">AVGO Broadcom Inc. 财报</div>
           <div class="cal-desc">日历数据：每股预期 $3.45 · 去年同期 $1.61 · 原始条目：AVGO Broadcom Inc. 财报</div>
+          <div class="cal-impact"><strong>所以呢：</strong>财报里的营收、利润与管理层指引是可核对的硬信息，公布后可与市场预期直接比对；在此之前不宜把单季数字外推成趋势。<span class="dim">（来源：Nasdaq 财报日历）</span></div>
+        </div>
+      </li>
+      <li class="cal-item">
+        <div class="cal-date"><div class="monthday">12/10</div><span class="weekday">周四 盘后</span></div>
+        <div class="cal-content">
+          <div class="cal-title">COST Costco Wholesale Corporation 财报</div>
+          <div class="cal-desc">日历数据：每股预期 $4.88 · 去年同期 $4.34 · 原始条目：COST Costco Wholesale Corporation 财报</div>
           <div class="cal-impact"><strong>所以呢：</strong>财报里的营收、利润与管理层指引是可核对的硬信息，公布后可与市场预期直接比对；在此之前不宜把单季数字外推成趋势。<span class="dim">（来源：Nasdaq 财报日历）</span></div>
         </div>
       </li>
@@ -1079,28 +1055,28 @@ a { color:var(--accent); text-decoration:none; }
   </div>
   <div class="module-body">
     <!-- BEGIN:DYNAMIC_METRICS -->
-    <div class="module-update">自动更新于 2026-12-04 08:12（北京时间）· 9 张卡的数值、涨跌、解读与来源全部按 Yahoo Finance 当日行情重取；2 年期收益率取自 FRED DGS2（2026-12-02）</div>
+    <div class="module-update">自动更新于 2026-12-05 07:22（北京时间）· 9 张卡的数值、涨跌、解读与来源全部按 Yahoo Finance 当日行情重取；2 年期收益率取自 FRED DGS2（2026-12-03）</div>
     <h4 style="font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-light);margin:0 0 10px;">第一组：资金成本与美元（股票贵不贵）</h4>
     <div class="metrics-grid" style="margin-bottom:8px;">
       <div class="metric-card">
         <div class="m-name">10 年期美债收益率 <span class="small muted">（全球资产的基准利率）</span></div>
-        <div class="m-value" id="metric-tnx">5.076%</div>
-        <div class="m-change up" id="metric-tnx-change">+0.0bp（较前一交易日）</div>
-        <div class="m-explain">10 年期美债收益率最新 5.076%，+0.0bp（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-value" id="metric-tnx">5.022%</div>
+        <div class="m-change down" id="metric-tnx-change">-5.4bp（较前一交易日）</div>
+        <div class="m-explain">10 年期美债收益率最新 5.022%，-5.4bp（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：Yahoo Finance ^TNX（每日重取）</div>
       </div>
       <div class="metric-card macro">
         <div class="m-name">30 年期美债收益率 <span class="small muted">（长端财政与通胀定价）</span></div>
-        <div class="m-value" id="metric-tyx">5.418%</div>
-        <div class="m-change down" id="metric-tyx-change">-0.7bp（较前一交易日）</div>
-        <div class="m-explain">30 年期美债收益率最新 5.418%，-0.7bp（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-value" id="metric-tyx">5.378%</div>
+        <div class="m-change down" id="metric-tyx-change">-4.0bp（较前一交易日）</div>
+        <div class="m-explain">30 年期美债收益率最新 5.378%，-4.0bp（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：Yahoo Finance ^TYX（每日重取）</div>
       </div>
       <div class="metric-card">
         <div class="m-name">美元指数 DXY <span class="small muted">（美元强弱）</span></div>
-        <div class="m-value" id="metric-dxy">105.05</div>
-        <div class="m-change up" id="metric-dxy-change">+0.01%（较前一交易日）</div>
-        <div class="m-explain">美元指数 DXY最新 105.05，+0.01%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-value" id="metric-dxy">104.94</div>
+        <div class="m-change down" id="metric-dxy-change">-0.09%（较前一交易日）</div>
+        <div class="m-explain">美元指数 DXY最新 104.94，-0.09%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：Yahoo Finance DX-Y.NYB（ICE 美元指数）</div>
       </div>
     </div>
@@ -1109,23 +1085,23 @@ a { color:var(--accent); text-decoration:none; }
     <div class="metrics-grid" style="margin-bottom:8px;">
       <div class="metric-card macro">
         <div class="m-name">2Y-10Y 美债利差 <span class="small muted">（衰退预警灯）</span></div>
-        <div class="m-value" id="metric-yieldcurve">+0.22%</div>
-        <div class="m-change up" id="metric-yieldcurve-change">曲线未倒挂 · 10Y 5.08% − 2Y 4.86%</div>
-        <div class="m-explain">2Y-10Y 美债利差最新 +0.22%，曲线未倒挂 · 10Y 5.08% − 2Y 4.86%。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
-        <div class="m-source">来源：Yahoo ^TNX − FRED DGS2（2026-12-02）</div>
+        <div class="m-value" id="metric-yieldcurve">+0.16%</div>
+        <div class="m-change up" id="metric-yieldcurve-change">曲线未倒挂 · 10Y 5.02% − 2Y 4.86%</div>
+        <div class="m-explain">2Y-10Y 美债利差最新 +0.16%，曲线未倒挂 · 10Y 5.02% − 2Y 4.86%。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-source">来源：Yahoo ^TNX − FRED DGS2（2026-12-03）</div>
       </div>
       <div class="metric-card macro">
         <div class="m-name">2 年期美债收益率 <span class="small muted">（政策预期最敏感的一端）</span></div>
         <div class="m-value" id="metric-ust2y">4.86%</div>
-        <div class="m-change flat" id="metric-ust2y-change">FRED 公布日 2026-12-02</div>
-        <div class="m-explain">2 年期美债收益率最新 4.86%，FRED 公布日 2026-12-02。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-change flat" id="metric-ust2y-change">FRED 公布日 2026-12-03</div>
+        <div class="m-explain">2 年期美债收益率最新 4.86%，FRED 公布日 2026-12-03。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：FRED / 美国财政部 DGS2（每个工作日更新，滞后约 1 个交易日）</div>
       </div>
       <div class="metric-card macro">
         <div class="m-name">铜金比 <span class="small muted">（增长 vs 避险）</span></div>
-        <div class="m-value" id="metric-cugold">0.00151</div>
-        <div class="m-change flat" id="metric-cugold-change">铜 $5.68 / 金 $3755</div>
-        <div class="m-explain">铜金比最新 0.00151，铜 $5.68 / 金 $3755。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-value" id="metric-cugold">0.00149</div>
+        <div class="m-change flat" id="metric-cugold-change">铜 $5.68 / 金 $3820</div>
+        <div class="m-explain">铜金比最新 0.00149，铜 $5.68 / 金 $3820。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：Yahoo Finance HG=F（COMEX 铜）/ GC=F（COMEX 金）</div>
       </div>
     </div>
@@ -1134,34 +1110,34 @@ a { color:var(--accent); text-decoration:none; }
     <div class="metrics-grid">
       <div class="metric-card">
         <div class="m-name">WTI 原油 <span class="small muted">（通胀与地缘供给）</span></div>
-        <div class="m-value" id="metric-wti">$84.47</div>
-        <div class="m-change up" id="metric-wti-change">+0.13%（较前一交易日）</div>
-        <div class="m-explain">WTI 原油最新 $84.47，+0.13%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-value" id="metric-wti">$83.07</div>
+        <div class="m-change down" id="metric-wti-change">-1.53%（较前一交易日）</div>
+        <div class="m-explain">WTI 原油最新 $83.07，-1.53%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：Yahoo Finance CL=F（NYMEX WTI）</div>
       </div>
       <div class="metric-card">
         <div class="m-name">黄金 <span class="small muted">（避险/抗通胀）</span></div>
-        <div class="m-value" id="metric-gold">$3755.10</div>
-        <div class="m-change down" id="metric-gold-change">-0.42%（较前一交易日）</div>
-        <div class="m-explain">黄金最新 $3755.10，-0.42%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-value" id="metric-gold">$3820.10</div>
+        <div class="m-change up" id="metric-gold-change">+1.30%（较前一交易日）</div>
+        <div class="m-explain">黄金最新 $3820.10，+1.30%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：Yahoo Finance GC=F（COMEX 期金）</div>
       </div>
       <div class="metric-card">
         <div class="m-name">比特币 BTC <span class="small muted">（风险偏好/流动性）</span></div>
-        <div class="m-value" id="metric-btc">$52,686</div>
-        <div class="m-change down" id="metric-btc-change">-10.99%（较前一交易日）</div>
-        <div class="m-explain">比特币 BTC最新 $52,686，-10.99%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
+        <div class="m-value" id="metric-btc">$44,671</div>
+        <div class="m-change down" id="metric-btc-change">-15.32%（较前一交易日）</div>
+        <div class="m-explain">比特币 BTC最新 $44,671，-15.32%（较前一交易日）。该指标的常见读法是把当日变化与同组其他指标对照；具体口径与来源见下方。</div>
         <div class="m-source">来源：Yahoo Finance BTC-USD</div>
       </div>
     </div>
 
     <div class="macro-summary" id="macro-summary">
       <div class="label">三句话串起来看</div>
-      <p><strong>第一组：钱的价格。</strong>本组指标当日数值：10 年期美债收益率 5.076%、30 年期美债收益率 5.418%、美元指数 DXY 105.05；可对照 05 模块的日程做后续核对。</p>
-      <p><strong>第二组：期限与政策预期。</strong>本组指标当日数值：2Y-10Y 美债利差 +0.22%、2 年期美债收益率 4.86%、铜金比 0.00151；可对照 05 模块的日程做后续核对。</p>
-      <p><strong>第三组：通胀与风险偏好。</strong>本组指标当日数值：WTI 原油 $84.47、黄金 $3755.10、比特币 BTC $52,686；可对照 05 模块的日程做后续核对。</p>
+      <p><strong>第一组：钱的价格。</strong>本组指标当日数值：10 年期美债收益率 5.022%、30 年期美债收益率 5.378%、美元指数 DXY 104.94；可对照 05 模块的日程做后续核对。</p>
+      <p><strong>第二组：期限与政策预期。</strong>本组指标当日数值：2Y-10Y 美债利差 +0.16%、2 年期美债收益率 4.86%、铜金比 0.00149；可对照 05 模块的日程做后续核对。</p>
+      <p><strong>第三组：通胀与风险偏好。</strong>本组指标当日数值：WTI 原油 $83.07、黄金 $3820.10、比特币 BTC $44,671；可对照 05 模块的日程做后续核对。</p>
       <p><strong>记一条链就够了：</strong>把三组的当日数字放在一起看，可以先确认资金成本、期限结构与风险资产的方向是否一致，再用 05 模块的日程核对后续数据。</p>
-      <p class="dim">（以上文字每日基于当日真实指标自动生成，更新于 2026-12-04 08:12 北京时间；页面打开时上方数值还会再向 Yahoo 刷新一次。）</p>
+      <p class="dim">（以上文字每日基于当日真实指标自动生成，更新于 2026-12-05 07:22 北京时间；页面打开时上方数值还会再向 Yahoo 刷新一次。）</p>
     </div>
     <!-- END:DYNAMIC_METRICS -->
   </div>
@@ -1185,9 +1161,9 @@ a { color:var(--accent); text-decoration:none; }
 
 <script>
 /* ==================== CONFIG ==================== */
-const EDITORIAL_DATE = '2026-12-03'; // 指数/个股深度解读所基于的交易日
-const EVENTS_DATE = '2026-12-04 08:12'; // 02 事件 / 05 日程最近一次自动更新时间（北京时间）
-const EXTRA_DATE = '2026-12-04 08:12'; // 01 情绪分 / 03 主题 / 06 宏观解读最近一次自动更新时间（北京时间）
+const EDITORIAL_DATE = '2026-12-04'; // 指数/个股深度解读所基于的交易日
+const EVENTS_DATE = '2026-12-05 07:22'; // 02 事件 / 05 日程最近一次自动更新时间（北京时间）
+const EXTRA_DATE = '2026-12-05 07:22'; // 01 情绪分 / 03 主题 / 06 宏观解读最近一次自动更新时间（北京时间）
 const YIELD_2Y_BASE = 4.86; // FRED DGS2 最近一个公布值，由每日管线更新；用于计算 2Y-10Y 利差
 
 /* 默认自选股：latest / fundamental / peNote / verdict 四段每天由 stockNotes 同步覆盖
@@ -1204,8 +1180,8 @@ const defaultStocks = [
     fundamental:"苹果主要收入来自硬件与软件生态，包括iPhone、Mac、iPad等设备及App Store、iCloud等服务。关键变量包括产品创新、市场需求及供应链管理。",
     peNote:"苹果当前估值处于较高水平，反映了市场对其品牌和技术生态的认可。",
     verdict:"苹果股价接近52周高点，对产品发布周期和市场需求高度敏感。往后需关注其新产品表现及供应链稳定性。",
-    baseQuote:{"price":346.85,"prev":350.95,"changePct":-1.168257586550781,"hi52":360.83,"lo52":243.42,"marketTime":1796331601},
-    baseDyn:{"tech":"股价在均线之间拉锯（352.3、351.1、342.8），方向未明。","funds":"成交量只有近 20 日均量的 70%，明显缩量。","valuationPos":88.09300740993105}
+    baseQuote:{"price":345.87,"prev":346.85,"changePct":-0.2825428859737691,"hi52":360.83,"lo52":243.42,"marketTime":1796418001},
+    baseDyn:{"tech":"股价在均线之间拉锯（349.8、351.2、343.1），方向未明。","funds":"成交量与近 20 日均量基本持平（约 75%）。","valuationPos":87.25832552593478}
   },
   {
     code:'TSLA', name:'特斯拉',
@@ -1213,8 +1189,8 @@ const defaultStocks = [
     fundamental:"特斯拉通过电动汽车销售、能源存储系统及软件订阅服务盈利，其核心变量包括交付量、工厂产能利用率及电池技术迭代速度。",
     peNote:"当前估值处于52周区间中下沿，反映市场对其增长预期有所回调。",
     verdict:"股价处于近一年中间位置，对交付量数据和供应链成本敏感，需关注新车型投产进度与毛利率变化。",
-    baseQuote:{"price":424.76,"prev":424.59,"changePct":0.04003862549754255,"hi52":498.83,"lo52":297.38,"marketTime":1796331600},
-    baseDyn:{"tech":"股价运行在 5/20/60 日所有均线上方（417.5、387.0、379.1），短中期趋势偏强。","funds":"成交量只有近 20 日均量的 68%，明显缩量。","valuationPos":63.23157110945644}
+    baseQuote:{"price":410.65,"prev":424.76,"changePct":-3.321875882851496,"hi52":498.83,"lo52":297.38,"marketTime":1796418001},
+    baseDyn:{"tech":"股价在均线之间拉锯（419.6、390.3、379.9），方向未明。","funds":"成交量与近 20 日均量基本持平（约 88%）。","valuationPos":56.227351700173735}
   },
   {
     code:'NVDA', name:'英伟达',
@@ -1222,8 +1198,8 @@ const defaultStocks = [
     fundamental:"英伟达主要收入来自GPU芯片，广泛应用于游戏、数据中心和人工智能领域。关键变量包括半导体周期、AI需求和技术迭代速度。",
     peNote:"当前估值处于相对低位，主要反映市场对半导体行业周期下行的担忧。",
     verdict:"股价位于52周低位，对半导体周期和AI需求敏感。往后需关注行业复苏信号和AI领域进展。",
-    baseQuote:{"price":150.57,"prev":151.72,"changePct":-0.7579752175059357,"hi52":243.37,"lo52":124.5,"marketTime":1796331600},
-    baseDyn:{"tech":"股价跌破 5/20/60 日所有均线（152.4、159.2、200.3），趋势偏弱。","funds":"成交量与近 20 日均量基本持平（约 70%）。","valuationPos":21.931521830571203}
+    baseQuote:{"price":138.81,"prev":150.57,"changePct":-7.810320781032072,"hi52":243.37,"lo52":124.5,"marketTime":1796418001},
+    baseDyn:{"tech":"股价跌破 5/20/60 日所有均线（150.1、157.1、199.0），趋势偏弱。","funds":"成交量与近 20 日均量基本持平（约 88%）。","valuationPos":12.038361234962567}
   },
   {
     code:'MSFT', name:'微软',
@@ -1231,8 +1207,8 @@ const defaultStocks = [
     fundamental:"微软主要收入来自硬件与软件生态，包括Windows操作系统、Office办公软件、Azure云服务等。关键变量在于云业务增长、企业软件需求以及AI技术应用。",
     peNote:"微软当前估值处于历史较高水平，主要反映其云业务和AI技术的前景。",
     verdict:"微软股价位于52周区间高位，对云业务和AI技术进展敏感。往后需关注云服务增长和企业软件需求变化。",
-    baseQuote:{"price":467.11,"prev":476.54,"changePct":-1.978847525915979,"hi52":559.15,"lo52":349.2,"marketTime":1796331601},
-    baseDyn:{"tech":"股价跌破 5/20/60 日所有均线（479.8、505.3、514.3），趋势偏弱。","funds":"成交量只有近 20 日均量的 68%，明显缩量。","valuationPos":56.16099071207432}
+    baseQuote:{"price":450,"prev":467.11,"changePct":-3.662948770096982,"hi52":559.15,"lo52":349.2,"marketTime":1796418001},
+    baseDyn:{"tech":"股价跌破 5/20/60 日所有均线（471.3、501.0、513.6），趋势偏弱。","funds":"成交量与近 20 日均量基本持平（约 99%）。","valuationPos":48.011431293165046}
   },
   {
     code:'AMZN', name:'亚马逊',
@@ -1240,8 +1216,8 @@ const defaultStocks = [
     fundamental:"公司核心收入来自电商平台佣金与AWS云计算服务，规模效应摊薄物流成本是关键。业务增长依赖全球线上消费渗透率及企业IT支出强度。",
     peNote:"当前估值处于52周较高区间，反映市场对其云服务持续增长的溢价预期。",
     verdict:"股价处于52周偏高位，对利率敏感度高于零售同行，需关注AWS营收增速与Prime会员留存率的边际变化。",
-    baseQuote:{"price":258.78,"prev":262.47,"changePct":-1.4058749571379794,"hi52":287.2,"lo52":196,"marketTime":1796331601},
-    baseDyn:{"tech":"股价在均线之间拉锯（259.3、259.7、255.1），方向未明。","funds":"成交量只有近 20 日均量的 69%，明显缩量。","valuationPos":68.83771929824559}
+    baseQuote:{"price":254.52,"prev":258.78,"changePct":-1.6461859494551214,"hi52":287.2,"lo52":196,"marketTime":1796418001},
+    baseDyn:{"tech":"股价跌破 5/20/60 日所有均线（259.4、259.4、255.2），趋势偏弱。","funds":"成交量与近 20 日均量基本持平（约 79%）。","valuationPos":64.16666666666669}
   }
 ];
 
@@ -1252,41 +1228,42 @@ const defaultStocks = [
    价格每次打开页面还会经 /api/quote 再刷新一次。 */
 const hotStocks = [
   {
+    "code": "NVDA",
+    "name": "英伟达",
+    "basePrice": 138.81,
+    "baseChg": -7.81,
+    "why": "Yahoo 美股热搜第 1 名，最新 $138.81，当日 -7.81%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+  },
+  {
+    "code": "ORCL",
+    "name": "甲骨文",
+    "basePrice": 97.52,
+    "baseChg": -9.44,
+    "why": "Yahoo 美股热搜第 2 名，最新 $97.52，当日 -9.44%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+  },
+  {
+    "code": "MOD",
+    "name": "Modexus Solutions, Inc.",
+    "basePrice": 142.59,
+    "baseChg": -3.66,
+    "why": "Yahoo 美股热搜第 3 名，最新 $142.59，当日 -3.66%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+  },
+  {
     "code": "BTC-USD",
     "name": "Bitcoin USD",
-    "basePrice": 52685.87,
-    "baseChg": -10.99,
-    "why": "Yahoo 美股热搜第 1 名，最新 $52685.87，当日 -10.99%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+    "basePrice": 44670.63,
+    "baseChg": -15.32,
+    "why": "Yahoo 美股热搜第 4 名，最新 $44670.63，当日 -15.32%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
   },
   {
-    "code": "SNDK",
-    "name": "闪迪",
-    "basePrice": 101.12,
-    "baseChg": 12.27,
-    "why": "Yahoo 美股热搜第 2 名，最新 $101.12，当日 +12.27%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
-  },
-  {
-    "code": "MSTR",
-    "name": "Strategy",
-    "basePrice": 70.96,
-    "baseChg": -15.49,
-    "why": "Yahoo 美股热搜第 3 名，最新 $70.96，当日 -15.49%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
-  },
-  {
-    "code": "IONQ",
-    "name": "IonQ, Inc.",
-    "basePrice": 34.64,
-    "baseChg": 20.32,
-    "why": "Yahoo 美股热搜第 4 名，最新 $34.64，当日 +20.32%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
-  },
-  {
-    "code": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "basePrice": 461.91,
-    "baseChg": 14.17,
-    "why": "Yahoo 美股热搜第 5 名，最新 $461.91，当日 +14.17%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+    "code": "ETH-USD",
+    "name": "Ethereum USD",
+    "basePrice": 1396.55,
+    "baseChg": -13.34,
+    "why": "Yahoo 美股热搜第 5 名，最新 $1396.55，当日 -13.34%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
   }
 ];
+
 
 
 
