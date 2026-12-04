@@ -1,21 +1,6 @@
 [
   {
     "kind": "macro",
-    "title": "ISM Services PMI",
-    "impact": "Medium",
-    "ts": 1796310000000,
-    "forecast": "54.6",
-    "previous": "54.5",
-    "source": "ForexFactory 经济日历",
-    "url": "https://www.forexfactory.com/calendar/253-us-ism-services-pmi",
-    "zh": "ISM 景气指数",
-    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
-    "dateLabel": "12/03",
-    "weekday": "周四",
-    "timeLabel": "23:00"
-  },
-  {
-    "kind": "macro",
     "title": "Average Hourly Earnings m/m",
     "impact": "High",
     "ts": 1796391000000,
@@ -73,5 +58,20 @@
     "dateLabel": "12/04",
     "weekday": "周五",
     "timeLabel": "23:00"
+  },
+  {
+    "kind": "earnings",
+    "title": "AVGO Broadcom Inc. 财报",
+    "ts": 1796817600000,
+    "timeNote": "盘后",
+    "forecast": "每股预期 $3.45",
+    "previous": "去年同期 $1.61",
+    "source": "Nasdaq 财报日历",
+    "url": "https://www.nasdaq.com/market-activity/stocks/avgo",
+    "zh": "AVGO Broadcom Inc. 财报",
+    "why": "财报里的营收、利润与管理层指引是可核对的硬信息，公布后可与市场预期直接比对；在此之前不宜把单季数字外推成趋势。",
+    "dateLabel": "12/09",
+    "weekday": "周三",
+    "timeLabel": "盘后"
   }
 ]
