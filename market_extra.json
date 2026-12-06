@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 07:09",
+  "updatedAt": "2026-12-07 07:12",
   "sentiment": {
     "score": 46,
     "label": "中性",
@@ -110,39 +110,32 @@
   ],
   "hotStocks": [
     {
-      "code": "BTC-USD",
-      "name": "Bitcoin USD",
-      "basePrice": 42976.8,
-      "baseChg": -5.4,
-      "why": "Yahoo 美股热搜第 1 名，最新 $42976.80，当日 -5.40%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "NVDA",
+      "name": "英伟达",
+      "basePrice": 138.81,
+      "baseChg": -7.81,
+      "why": "Yahoo 美股热搜第 1 名，最新 $138.81，当日 -7.81%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "ETH-USD",
-      "name": "Ethereum USD",
-      "basePrice": 1322.75,
-      "baseChg": -6.41,
-      "why": "Yahoo 美股热搜第 2 名，最新 $1322.75，当日 -6.41%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "MU",
+      "name": "美光科技",
+      "basePrice": 727.08,
+      "baseChg": -4.47,
+      "why": "Yahoo 美股热搜第 2 名，最新 $727.08，当日 -4.47%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "ALGO-USD",
-      "name": "Algorand USD",
-      "basePrice": 0.13,
-      "baseChg": 21.92,
-      "why": "Yahoo 美股热搜第 3 名，最新 $0.13，当日 +21.92%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SOXL",
+      "name": "Direxion Daily Semiconductor Bu",
+      "basePrice": 38.2,
+      "baseChg": -19.78,
+      "why": "Yahoo 美股热搜第 3 名，最新 $38.20，当日 -19.78%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "XRP-USD",
-      "name": "XRP USD",
-      "basePrice": 0.73,
-      "baseChg": -0.68,
-      "why": "Yahoo 美股热搜第 4 名，最新 $0.73，当日 -0.68%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
-    },
-    {
-      "code": "SOL-USD",
-      "name": "Solana USD",
-      "basePrice": 56.19,
-      "baseChg": -2.35,
-      "why": "Yahoo 美股热搜第 5 名，最新 $56.19，当日 -2.35%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SNDK",
+      "name": "闪迪",
+      "basePrice": 102.46,
+      "baseChg": 1.33,
+      "why": "Yahoo 美股热搜第 4 名，最新 $102.46，当日 +1.33%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -158,8 +151,8 @@
     },
     {
       "id": "dxy",
-      "value": "104.94",
-      "change": "+0.04%（较前一交易日）"
+      "value": "104.97",
+      "change": "+0.07%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -188,8 +181,8 @@
     },
     {
       "id": "btc",
-      "value": "$42,977",
-      "change": "-5.40%（较前一交易日）"
+      "value": "$46,276",
+      "change": "+7.57%（较前一交易日）"
     }
   ]
 }
