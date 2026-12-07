@@ -1,188 +1,190 @@
 {
-  "updatedAt": "2026-12-07 07:12",
+  "updatedAt": "2026-12-08 07:27",
   "sentiment": {
-    "score": 46,
-    "label": "中性",
+    "score": 33,
+    "label": "恐惧",
     "parts": [
       {
         "label": "指数动能",
-        "score": 28,
-        "raw": "SPY 较 125 日均线 -3.54%"
+        "score": 22,
+        "raw": "SPY 较 125 日均线 -4.44%"
       },
       {
         "label": "板块宽度",
-        "score": 45,
-        "raw": "11 个行业 ETF 中 5 个上涨"
+        "score": 9,
+        "raw": "11 个行业 ETF 中 1 个上涨"
       },
       {
         "label": "波动率",
-        "score": 52,
-        "raw": "VIX 21.67"
+        "score": 44,
+        "raw": "VIX 23.26"
       },
       {
         "label": "避险需求",
-        "score": 53,
-        "raw": "SPY 与 IEF 近 20 日相对收益 +0.51%"
+        "score": 44,
+        "raw": "SPY 与 IEF 近 20 日相对收益 -0.96%"
       },
       {
         "label": "信用需求",
-        "score": 50,
-        "raw": "HYG 与 IEF 近 20 日相对收益 -0.02%"
-      },
-      {
-        "label": "指数动量",
-        "score": 45,
-        "raw": "标普500 近 20 日 -0.77%"
+        "score": 46,
+        "raw": "HYG 与 IEF 近 20 日相对收益 -0.42%"
       }
     ]
   },
   "ust2y": {
-    "date": "2026-12-03",
-    "value": 4.86
+    "date": "2026-12-04",
+    "value": 4.79
   },
   "sectors": [
     {
       "sym": "XLK",
       "zh": "科技",
-      "chgPct": -3.76,
-      "price": 160.81
+      "chgPct": -2.23,
+      "price": 157.23
     },
     {
       "sym": "XLC",
       "zh": "通信服务",
-      "chgPct": -0.55,
-      "price": 108.03
+      "chgPct": 1.74,
+      "price": 109.91
     },
     {
       "sym": "XLY",
       "zh": "可选消费",
-      "chgPct": -0.68,
-      "price": 119.95
+      "chgPct": -2.18,
+      "price": 117.33
     },
     {
       "sym": "XLP",
       "zh": "必需消费",
-      "chgPct": 1,
-      "price": 92.62
+      "chgPct": -0.18,
+      "price": 92.45
     },
     {
       "sym": "XLB",
       "zh": "材料",
-      "chgPct": 0.75,
-      "price": 52.59
+      "chgPct": -1.65,
+      "price": 51.72
     },
     {
       "sym": "XLE",
       "zh": "能源",
-      "chgPct": 0.13,
-      "price": 62.91
+      "chgPct": -0.67,
+      "price": 62.49
     },
     {
       "sym": "XLF",
       "zh": "金融",
-      "chgPct": -0.26,
-      "price": 56.45
+      "chgPct": -0.35,
+      "price": 56.25
     },
     {
       "sym": "XLV",
       "zh": "医疗",
-      "chgPct": 1.57,
-      "price": 185.38
+      "chgPct": -0.02,
+      "price": 185.34
     },
     {
       "sym": "XLI",
       "zh": "工业",
-      "chgPct": -0.96,
-      "price": 170.65
+      "chgPct": -2.19,
+      "price": 166.91
     },
     {
       "sym": "XLU",
       "zh": "公用事业",
-      "chgPct": -0.54,
-      "price": 44.41
+      "chgPct": -0.56,
+      "price": 44.16
     },
     {
       "sym": "XLRE",
       "zh": "房地产",
-      "chgPct": 1.07,
-      "price": 44.36
+      "chgPct": -0.38,
+      "price": 44.19
     }
   ],
   "hotStocks": [
     {
-      "code": "NVDA",
-      "name": "英伟达",
-      "basePrice": 138.81,
-      "baseChg": -7.81,
-      "why": "Yahoo 美股热搜第 1 名，最新 $138.81，当日 -7.81%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "TSLA",
+      "name": "特斯拉",
+      "basePrice": 368.12,
+      "baseChg": -10.36,
+      "why": "Yahoo 美股热搜第 1 名，最新 $368.12，当日 -10.36%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "MU",
-      "name": "美光科技",
-      "basePrice": 727.08,
-      "baseChg": -4.47,
-      "why": "Yahoo 美股热搜第 2 名，最新 $727.08，当日 -4.47%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "AGXI",
+      "name": "Ace Green Holdings, Inc. Common Stock",
+      "basePrice": 130,
+      "baseChg": 480.88,
+      "why": "Yahoo 美股热搜第 2 名，最新 $130.00，当日 +480.88%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SOXL",
-      "name": "Direxion Daily Semiconductor Bu",
-      "basePrice": 38.2,
-      "baseChg": -19.78,
-      "why": "Yahoo 美股热搜第 3 名，最新 $38.20，当日 -19.78%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "META",
+      "name": "Meta",
+      "basePrice": 650.6,
+      "baseChg": 3.98,
+      "why": "Yahoo 美股热搜第 3 名，最新 $650.60，当日 +3.98%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SNDK",
-      "name": "闪迪",
-      "basePrice": 102.46,
-      "baseChg": 1.33,
-      "why": "Yahoo 美股热搜第 4 名，最新 $102.46，当日 +1.33%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "TOL",
+      "name": "Toll Brothers, Inc.",
+      "basePrice": 144.64,
+      "baseChg": -0.63,
+      "why": "Yahoo 美股热搜第 4 名，最新 $144.64，当日 -0.63%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+    },
+    {
+      "code": "SHOP",
+      "name": "Shopify Inc.",
+      "basePrice": 147.02,
+      "baseChg": 3.78,
+      "why": "Yahoo 美股热搜第 5 名，最新 $147.02，当日 +3.78%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
     {
       "id": "tnx",
-      "value": "5.022%",
-      "change": "-5.4bp（较前一交易日）"
+      "value": "5.004%",
+      "change": "-1.8bp（较前一交易日）"
     },
     {
       "id": "tyx",
-      "value": "5.378%",
-      "change": "-4.0bp（较前一交易日）"
+      "value": "5.366%",
+      "change": "-1.2bp（较前一交易日）"
     },
     {
       "id": "dxy",
-      "value": "104.97",
-      "change": "+0.07%（较前一交易日）"
+      "value": "104.67",
+      "change": "-0.21%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
-      "value": "+0.16%",
-      "change": "曲线未倒挂 · 10Y 5.02% − 2Y 4.86%"
+      "value": "+0.21%",
+      "change": "曲线未倒挂 · 10Y 5.00% − 2Y 4.79%"
     },
     {
       "id": "ust2y",
-      "value": "4.86%",
-      "change": "FRED 公布日 2026-12-03"
+      "value": "4.79%",
+      "change": "FRED 公布日 2026-12-04"
     },
     {
       "id": "cugold",
-      "value": "0.00149",
-      "change": "铜 $5.66 / 金 $3783"
+      "value": "0.00146",
+      "change": "铜 $5.57 / 金 $3816"
     },
     {
       "id": "wti",
-      "value": "$83.15",
-      "change": "-1.43%（较前一交易日）"
+      "value": "$81.22",
+      "change": "-0.45%（较前一交易日）"
     },
     {
       "id": "gold",
-      "value": "$3783.30",
-      "change": "+0.33%（较前一交易日）"
+      "value": "$3815.80",
+      "change": "+0.82%（较前一交易日）"
     },
     {
       "id": "btc",
-      "value": "$46,276",
-      "change": "+7.57%（较前一交易日）"
+      "value": "$47,951",
+      "change": "+3.36%（较前一交易日）"
     }
   ]
 }
