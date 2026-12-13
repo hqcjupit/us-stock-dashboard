@@ -24,8 +24,8 @@
       "nasdaq": {
         "symbol": "^IXIC",
         "price": 23587.96,
-        "prev": 23334.34,
-        "changePct": 1.0868959653454908,
+        "prev": 23334.3,
+        "changePct": 1.0870692499882142,
         "marketTime": 1797027359
       },
       "dow": {
@@ -33,7 +33,7 @@
         "price": 48993.88,
         "prev": 49148.6,
         "changePct": -0.3148004215786435,
-        "marketTime": 1797025200
+        "marketTime": 1797025201
       }
     },
     "vix": {

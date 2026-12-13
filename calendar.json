@@ -15,6 +15,36 @@
     "timeLabel": "盘后"
   },
   {
+    "kind": "macro",
+    "title": "PPI m/m",
+    "impact": "High",
+    "ts": 1797341400000,
+    "forecast": "-0.2%",
+    "previous": "0.3%",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/86-us-ppi-mm",
+    "zh": "PPI 生产者物价指数（月率）",
+    "why": "这类通胀读数会影响市场对利率路径的预期；公布后可比对给定预期与前值，并观察美债收益率与股指的实际反应。",
+    "dateLabel": "12/15",
+    "weekday": "周二",
+    "timeLabel": "21:30"
+  },
+  {
+    "kind": "macro",
+    "title": "Retail Sales m/m",
+    "impact": "High",
+    "ts": 1797427800000,
+    "forecast": "0.0%",
+    "previous": "0.2%",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/102-us-retail-sales-mm",
+    "zh": "零售销售（月率）",
+    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
+    "dateLabel": "12/16",
+    "weekday": "周三",
+    "timeLabel": "21:30"
+  },
+  {
     "kind": "earnings",
     "title": "MU Micron Technology, Inc. 财报",
     "ts": 1797508800000,
@@ -28,5 +58,20 @@
     "dateLabel": "12/17",
     "weekday": "周四",
     "timeLabel": "盘后"
+  },
+  {
+    "kind": "macro",
+    "title": "Philly Fed Manufacturing Index",
+    "impact": "Medium",
+    "ts": 1797514200000,
+    "forecast": "11.8",
+    "previous": "6.3",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index",
+    "zh": "Philly Fed Manufacturing Index",
+    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
+    "dateLabel": "12/17",
+    "weekday": "周四",
+    "timeLabel": "21:30"
   }
 ]
