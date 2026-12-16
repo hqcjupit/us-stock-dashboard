@@ -1,38 +1,33 @@
 {
-  "updatedAt": "2026-12-16 00:08",
+  "updatedAt": "2026-12-16 17:55",
   "sentiment": {
-    "score": 18,
+    "score": 12,
     "label": "极度恐惧",
     "parts": [
       {
         "label": "指数动能",
-        "score": 3,
-        "raw": "SPY 较 125 日均线 -7.58%"
+        "score": 4,
+        "raw": "SPY 较 125 日均线 -7.43%"
       },
       {
         "label": "板块宽度",
-        "score": 36,
-        "raw": "11 个行业 ETF 中 4 个上涨"
+        "score": 0,
+        "raw": "11 个行业 ETF 中 0 个上涨"
       },
       {
         "label": "波动率",
-        "score": 34,
-        "raw": "VIX 25.12"
+        "score": 39,
+        "raw": "VIX 24.19"
       },
       {
         "label": "避险需求",
-        "score": 1,
-        "raw": "SPY 与 IEF 近 20 日相对收益 -7.85%"
+        "score": 0,
+        "raw": "SPY 与 IEF 近 20 日相对收益 -9.76%"
       },
       {
         "label": "信用需求",
-        "score": 23,
-        "raw": "HYG 与 IEF 近 20 日相对收益 -2.75%"
-      },
-      {
-        "label": "指数动量",
-        "score": 12,
-        "raw": "标普500 近 20 日 -6.05%"
+        "score": 17,
+        "raw": "HYG 与 IEF 近 20 日相对收益 -3.30%"
       }
     ]
   },
@@ -40,122 +35,122 @@
     {
       "sym": "XLK",
       "zh": "科技",
-      "chgPct": 0.52,
-      "price": 153.987
+      "chgPct": -0.78,
+      "price": 152
     },
     {
       "sym": "XLC",
       "zh": "通信服务",
-      "chgPct": 0.21,
-      "price": 109.08
+      "chgPct": -0.77,
+      "price": 108.01
     },
     {
       "sym": "XLY",
       "zh": "可选消费",
-      "chgPct": -0.29,
-      "price": 115.1
+      "chgPct": -1.53,
+      "price": 113.66
     },
     {
       "sym": "XLP",
       "zh": "必需消费",
-      "chgPct": -0.47,
-      "price": 88.635
+      "chgPct": -1.29,
+      "price": 87.9
     },
     {
       "sym": "XLB",
       "zh": "材料",
-      "chgPct": -0.9,
-      "price": 48.66
+      "chgPct": -2.24,
+      "price": 48
     },
     {
       "sym": "XLE",
       "zh": "能源",
-      "chgPct": -1.14,
-      "price": 57.615
+      "chgPct": -2.26,
+      "price": 56.96
     },
     {
       "sym": "XLF",
       "zh": "金融",
-      "chgPct": -1.16,
-      "price": 53.035
+      "chgPct": -1.58,
+      "price": 52.81
     },
     {
       "sym": "XLV",
       "zh": "医疗",
-      "chgPct": -1.1,
-      "price": 176.44
+      "chgPct": -1.41,
+      "price": 175.89
     },
     {
       "sym": "XLI",
       "zh": "工业",
-      "chgPct": -0.41,
-      "price": 161.49
+      "chgPct": -1.82,
+      "price": 159.19
     },
     {
       "sym": "XLU",
       "zh": "公用事业",
-      "chgPct": 0.17,
-      "price": 42.22
+      "chgPct": -0.62,
+      "price": 41.89
     },
     {
       "sym": "XLRE",
       "zh": "房地产",
-      "chgPct": 0.45,
-      "price": 43.735
+      "chgPct": -0.07,
+      "price": 43.51
     }
   ],
   "hotStocks": [
     {
       "code": "NVDA",
       "name": "英伟达",
-      "basePrice": 122.02,
-      "baseChg": -1.29,
-      "why": "Yahoo 美股热搜第 1 名，最新 $122.02，当日 -1.29%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "basePrice": 119.22,
+      "baseChg": -3.56,
+      "why": "Yahoo 美股热搜第 1 名，最新 $119.22，当日 -3.56%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "ORCL",
-      "name": "甲骨文",
-      "basePrice": 108.17,
-      "baseChg": 9.7,
-      "why": "Yahoo 美股热搜第 2 名，最新 $108.17，当日 +9.70%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "BYND",
+      "name": "Beyond Meat, Inc.",
+      "basePrice": 10.69,
+      "baseChg": 36.18,
+      "why": "Yahoo 美股热搜第 2 名，最新 $10.69，当日 +36.18%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "BTC-USD",
-      "name": "Bitcoin USD",
-      "basePrice": 44962.93,
-      "baseChg": -3.95,
-      "why": "Yahoo 美股热搜第 3 名，最新 $44962.93，当日 -3.95%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
-    },
-    {
-      "code": "NET",
-      "name": "Cloudflare, Inc.",
-      "basePrice": 331.39,
-      "baseChg": 6.37,
-      "why": "Yahoo 美股热搜第 4 名，最新 $331.39，当日 +6.37%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "ANT",
+      "name": "Anthropic, PBC",
+      "basePrice": 129.22,
+      "baseChg": 4.88,
+      "why": "Yahoo 美股热搜第 3 名，最新 $129.22，当日 +4.88%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
       "code": "PFE",
       "name": "Pfizer, Inc.",
-      "basePrice": 26.78,
-      "baseChg": -4.23,
-      "why": "Yahoo 美股热搜第 5 名，最新 $26.78，当日 -4.23%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "basePrice": 26.59,
+      "baseChg": -4.9,
+      "why": "Yahoo 美股热搜第 4 名，最新 $26.59，当日 -4.90%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+    },
+    {
+      "code": "GRAL",
+      "name": "GRAIL, Inc.",
+      "basePrice": 87,
+      "baseChg": -11.19,
+      "why": "Yahoo 美股热搜第 5 名，最新 $87.00，当日 -11.19%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
     {
       "id": "tnx",
-      "value": "4.863%",
-      "change": "+0.4bp（较前一交易日）"
+      "value": "4.839%",
+      "change": "-2.0bp（较前一交易日）"
     },
     {
       "id": "tyx",
-      "value": "5.259%",
-      "change": "+1.7bp（较前一交易日）"
+      "value": "5.243%",
+      "change": "+0.1bp（较前一交易日）"
     },
     {
       "id": "dxy",
-      "value": "105.89",
-      "change": "-0.03%（较前一交易日）"
+      "value": "106.21",
+      "change": "+0.46%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -169,23 +164,23 @@
     },
     {
       "id": "cugold",
-      "value": "0.00143",
-      "change": "铜 $5.31 / 金 $3721"
+      "value": "0.00144",
+      "change": "铜 $5.30 / 金 $3679"
     },
     {
       "id": "wti",
-      "value": "$76.18",
-      "change": "-1.73%（较前一交易日）"
+      "value": "$76.35",
+      "change": "+0.35%（较前一交易日）"
     },
     {
       "id": "gold",
-      "value": "$3721.30",
-      "change": "+0.86%（较前一交易日）"
+      "value": "$3679.30",
+      "change": "-1.57%（较前一交易日）"
     },
     {
       "id": "btc",
-      "value": "$45,019",
-      "change": "-3.83%（较前一交易日）"
+      "value": "$43,813",
+      "change": "-2.40%（较前一交易日）"
     }
   ]
 }
