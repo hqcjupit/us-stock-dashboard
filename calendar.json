@@ -1,20 +1,5 @@
 [
   {
-    "kind": "macro",
-    "title": "Retail Sales m/m",
-    "impact": "High",
-    "ts": 1797427800000,
-    "forecast": "0.0%",
-    "previous": "0.2%",
-    "source": "ForexFactory 经济日历",
-    "url": "https://www.forexfactory.com/calendar/102-us-retail-sales-mm",
-    "zh": "零售销售（月率）",
-    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
-    "dateLabel": "12/16",
-    "weekday": "周三",
-    "timeLabel": "21:30"
-  },
-  {
     "kind": "earnings",
     "title": "MU Micron Technology, Inc. 财报",
     "ts": 1797508800000,
