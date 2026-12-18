@@ -1,35 +1,5 @@
 [
   {
-    "kind": "earnings",
-    "title": "MU Micron Technology, Inc. 财报",
-    "ts": 1797508800000,
-    "timeNote": "盘后",
-    "forecast": "每股预期 $38.22",
-    "previous": "去年同期 $4.61",
-    "source": "Nasdaq 财报日历",
-    "url": "https://www.nasdaq.com/market-activity/stocks/mu",
-    "zh": "MU Micron Technology, Inc. 财报",
-    "why": "财报里的营收、利润与管理层指引是可核对的硬信息，公布后可与市场预期直接比对；在此之前不宜把单季数字外推成趋势。",
-    "dateLabel": "12/17",
-    "weekday": "周四",
-    "timeLabel": "盘后"
-  },
-  {
-    "kind": "macro",
-    "title": "Philly Fed Manufacturing Index",
-    "impact": "Medium",
-    "ts": 1797514200000,
-    "forecast": "12.3",
-    "previous": "6.3",
-    "source": "ForexFactory 经济日历",
-    "url": "https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index",
-    "zh": "Philly Fed Manufacturing Index",
-    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
-    "dateLabel": "12/17",
-    "weekday": "周四",
-    "timeLabel": "21:30"
-  },
-  {
     "kind": "macro",
     "title": "Revised UoM Consumer Sentiment",
     "impact": "Medium",
