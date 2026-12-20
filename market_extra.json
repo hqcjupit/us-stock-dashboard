@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19 09:33",
+  "updatedAt": "2026-12-20 09:21",
   "sentiment": {
-    "score": 55,
+    "score": 61,
     "label": "贪婪",
     "parts": [
       {
         "label": "指数动能",
-        "score": 22,
-        "raw": "SPY 较 125 日均线 -4.42%"
+        "score": 29,
+        "raw": "SPY 较 125 日均线 -3.32%"
       },
       {
         "label": "板块宽度",
@@ -21,13 +21,13 @@
       },
       {
         "label": "避险需求",
-        "score": 37,
-        "raw": "SPY 与 IEF 近 20 日相对收益 -2.07%"
+        "score": 59,
+        "raw": "SPY 与 IEF 近 20 日相对收益 +1.47%"
       },
       {
         "label": "信用需求",
-        "score": 39,
-        "raw": "HYG 与 IEF 近 20 日相对收益 -1.06%"
+        "score": 42,
+        "raw": "HYG 与 IEF 近 20 日相对收益 -0.78%"
       },
       {
         "label": "指数动量",
@@ -106,39 +106,39 @@
   ],
   "hotStocks": [
     {
-      "code": "ANT",
-      "name": "Anthropic, PBC",
-      "basePrice": 155.07,
-      "baseChg": 12.78,
-      "why": "Yahoo 美股热搜第 1 名，最新 $155.07，当日 +12.78%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "BTC-USD",
+      "name": "Bitcoin USD",
+      "basePrice": 46940.71,
+      "baseChg": -0.08,
+      "why": "Yahoo 美股热搜第 1 名，最新 $46940.71，当日 -0.08%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "RGTI",
-      "name": "Rigetti Computing, Inc.",
-      "basePrice": 13.21,
-      "baseChg": 17.42,
-      "why": "Yahoo 美股热搜第 2 名，最新 $13.21，当日 +17.42%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "KODK",
+      "name": "Eastman Kodak Company",
+      "basePrice": 10.2,
+      "baseChg": 3.55,
+      "why": "Yahoo 美股热搜第 2 名，最新 $10.20，当日 +3.55%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SMR",
-      "name": "NuScale Power Corporation",
-      "basePrice": 3.1,
-      "baseChg": 15.67,
-      "why": "Yahoo 美股热搜第 3 名，最新 $3.10，当日 +15.67%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "XRP-USD",
+      "name": "XRP USD",
+      "basePrice": 0.79,
+      "baseChg": -0.13,
+      "why": "Yahoo 美股热搜第 3 名，最新 $0.79，当日 -0.13%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "FSELX",
-      "name": "Fidelity Select Semiconductors ",
-      "basePrice": 42.79,
-      "baseChg": -13.31,
-      "why": "Yahoo 美股热搜第 4 名，最新 $42.79，当日 -13.31%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SOL-USD",
+      "name": "Solana USD",
+      "basePrice": 60.13,
+      "baseChg": 1.09,
+      "why": "Yahoo 美股热搜第 4 名，最新 $60.13，当日 +1.09%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "TSLA",
-      "name": "特斯拉",
-      "basePrice": 393.33,
-      "baseChg": 4.6,
-      "why": "Yahoo 美股热搜第 5 名，最新 $393.33，当日 +4.60%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "AXP",
+      "name": "American Express Company",
+      "basePrice": 302.22,
+      "baseChg": 1.38,
+      "why": "Yahoo 美股热搜第 5 名，最新 $302.22，当日 +1.38%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -155,7 +155,7 @@
     {
       "id": "dxy",
       "value": "106.44",
-      "change": "+0.37%（较前一交易日）"
+      "change": "+0.14%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -169,23 +169,23 @@
     },
     {
       "id": "cugold",
-      "value": "0.00149",
-      "change": "铜 $5.47 / 金 $3675"
+      "value": "0.00148",
+      "change": "铜 $5.45 / 金 $3678"
     },
     {
       "id": "wti",
-      "value": "$81.05",
-      "change": "+0.17%（较前一交易日）"
+      "value": "$80.69",
+      "change": "-0.27%（较前一交易日）"
     },
     {
       "id": "gold",
-      "value": "$3675.10",
-      "change": "-1.59%（较前一交易日）"
+      "value": "$3677.90",
+      "change": "-1.52%（较前一交易日）"
     },
     {
       "id": "btc",
-      "value": "$46,643",
-      "change": "+3.26%（较前一交易日）"
+      "value": "$46,957",
+      "change": "-0.04%（较前一交易日）"
     }
   ]
 }

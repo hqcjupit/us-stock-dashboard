@@ -24,15 +24,15 @@
       "nasdaq": {
         "symbol": "^IXIC",
         "price": 24888.18,
-        "prev": 24420.176,
-        "changePct": 1.9164644841216578,
+        "prev": 24420.2,
+        "changePct": 1.9163643213405277,
         "marketTime": 1797632159
       },
       "dow": {
         "symbol": "^DJI",
         "price": 49574.63,
-        "prev": 48973.79,
-        "changePct": 1.2268603267176106,
+        "prev": 48973.8,
+        "changePct": 1.2268396571227767,
         "marketTime": 1797630041
       }
     },
