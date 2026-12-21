@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 09:21",
+  "updatedAt": "2026-12-21 09:31",
   "sentiment": {
     "score": 61,
     "label": "贪婪",
@@ -108,37 +108,37 @@
     {
       "code": "BTC-USD",
       "name": "Bitcoin USD",
-      "basePrice": 46940.71,
-      "baseChg": -0.08,
-      "why": "Yahoo 美股热搜第 1 名，最新 $46940.71，当日 -0.08%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "basePrice": 45929.02,
+      "baseChg": -2.22,
+      "why": "Yahoo 美股热搜第 1 名，最新 $45929.02，当日 -2.22%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "KODK",
-      "name": "Eastman Kodak Company",
-      "basePrice": 10.2,
-      "baseChg": 3.55,
-      "why": "Yahoo 美股热搜第 2 名，最新 $10.20，当日 +3.55%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "ANT",
+      "name": "Anthropic, PBC",
+      "basePrice": 155.07,
+      "baseChg": 12.78,
+      "why": "Yahoo 美股热搜第 2 名，最新 $155.07，当日 +12.78%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "XRP-USD",
-      "name": "XRP USD",
-      "basePrice": 0.79,
-      "baseChg": -0.13,
-      "why": "Yahoo 美股热搜第 3 名，最新 $0.79，当日 -0.13%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "GOOGN",
+      "name": "Alphabet Inc. - Depositary Shar",
+      "basePrice": 41.9,
+      "baseChg": 0.96,
+      "why": "Yahoo 美股热搜第 3 名，最新 $41.90，当日 +0.96%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SOL-USD",
-      "name": "Solana USD",
-      "basePrice": 60.13,
-      "baseChg": 1.09,
-      "why": "Yahoo 美股热搜第 4 名，最新 $60.13，当日 +1.09%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SPCX",
+      "name": "SpaceX",
+      "basePrice": 154,
+      "baseChg": 1.04,
+      "why": "Yahoo 美股热搜第 4 名，最新 $154.00，当日 +1.04%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "AXP",
-      "name": "American Express Company",
-      "basePrice": 302.22,
-      "baseChg": 1.38,
-      "why": "Yahoo 美股热搜第 5 名，最新 $302.22，当日 +1.38%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "RGTI",
+      "name": "Rigetti Computing, Inc.",
+      "basePrice": 13.21,
+      "baseChg": 17.42,
+      "why": "Yahoo 美股热搜第 5 名，最新 $13.21，当日 +17.42%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -154,8 +154,8 @@
     },
     {
       "id": "dxy",
-      "value": "106.44",
-      "change": "+0.14%（较前一交易日）"
+      "value": "106.26",
+      "change": "-0.03%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -169,23 +169,23 @@
     },
     {
       "id": "cugold",
-      "value": "0.00148",
-      "change": "铜 $5.45 / 金 $3678"
+      "value": "0.00149",
+      "change": "铜 $5.51 / 金 $3689"
     },
     {
       "id": "wti",
-      "value": "$80.69",
-      "change": "-0.27%（较前一交易日）"
+      "value": "$81.07",
+      "change": "+0.47%（较前一交易日）"
     },
     {
       "id": "gold",
-      "value": "$3677.90",
-      "change": "-1.52%（较前一交易日）"
+      "value": "$3689.00",
+      "change": "+0.30%（较前一交易日）"
     },
     {
       "id": "btc",
-      "value": "$46,957",
-      "change": "-0.04%（较前一交易日）"
+      "value": "$45,892",
+      "change": "-2.30%（较前一交易日）"
     }
   ]
 }

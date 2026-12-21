@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "kind": "macro",
+    "title": "CB Consumer Confidence",
+    "impact": "Medium",
+    "ts": 1797951600000,
+    "forecast": "101.6",
+    "previous": "103.3",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence",
+    "zh": "CB Consumer Confidence",
+    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
+    "dateLabel": "12/22",
+    "weekday": "周二",
+    "timeLabel": "23:00"
+  },
+  {
+    "kind": "macro",
+    "title": "Core PCE Price Index m/m",
+    "impact": "High",
+    "ts": 1798032600000,
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm",
+    "zh": "核心 PCE 物价指数",
+    "why": "这类通胀读数会影响市场对利率路径的预期；公布后可比对给定预期与前值，并观察美债收益率与股指的实际反应。",
+    "dateLabel": "12/23",
+    "weekday": "周三",
+    "timeLabel": "21:30"
+  },
+  {
+    "kind": "macro",
+    "title": "Final GDP q/q",
+    "impact": "High",
+    "ts": 1798032600000,
+    "forecast": "4.3%",
+    "previous": "4.3%",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/28-us-final-gdp-qq",
+    "zh": "Final GDP q/q",
+    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
+    "dateLabel": "12/23",
+    "weekday": "周三",
+    "timeLabel": "21:30"
+  },
+  {
+    "kind": "macro",
+    "title": "Final GDP Price Index q/q",
+    "impact": "Medium",
+    "ts": 1798032600000,
+    "forecast": "1.9%",
+    "previous": "1.9%",
+    "source": "ForexFactory 经济日历",
+    "url": "https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq",
+    "zh": "Final GDP Price Index q/q",
+    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
+    "dateLabel": "12/23",
+    "weekday": "周三",
+    "timeLabel": "21:30"
+  }
+]
