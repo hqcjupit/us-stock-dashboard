@@ -1,21 +1,6 @@
 [
   {
     "kind": "macro",
-    "title": "CB Consumer Confidence",
-    "impact": "Medium",
-    "ts": 1797951600000,
-    "forecast": "101.6",
-    "previous": "103.3",
-    "source": "ForexFactory 经济日历",
-    "url": "https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence",
-    "zh": "CB Consumer Confidence",
-    "why": "这类数据公布后可直接比对给定预期与前值，再观察市场实际反应；单月读数不足以定趋势。",
-    "dateLabel": "12/22",
-    "weekday": "周二",
-    "timeLabel": "23:00"
-  },
-  {
-    "kind": "macro",
     "title": "Core PCE Price Index m/m",
     "impact": "High",
     "ts": 1798032600000,
