@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 10:41",
+  "updatedAt": "2026-12-26 10:29",
   "sentiment": {
     "score": 73,
     "label": "贪婪",
@@ -112,37 +112,37 @@
     {
       "code": "BTC-USD",
       "name": "Bitcoin USD",
-      "basePrice": 49486.42,
-      "baseChg": 5.03,
-      "why": "Yahoo 美股热搜第 1 名，最新 $49486.42，当日 +5.03%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "basePrice": 50019.76,
+      "baseChg": 1.38,
+      "why": "Yahoo 美股热搜第 1 名，最新 $50019.76，当日 +1.38%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "MRNA",
-      "name": "Moderna, Inc.",
-      "basePrice": 250.86,
-      "baseChg": -0.5,
-      "why": "Yahoo 美股热搜第 2 名，最新 $250.86，当日 -0.50%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SPCX",
+      "name": "SpaceX",
+      "basePrice": 155.15,
+      "baseChg": 0.16,
+      "why": "Yahoo 美股热搜第 2 名，最新 $155.15，当日 +0.16%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "XIFR",
-      "name": "XPLR Infrastructure, LP",
-      "basePrice": 10.78,
-      "baseChg": 95.64,
-      "why": "Yahoo 美股热搜第 3 名，最新 $10.78，当日 +95.64%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "OKTA",
+      "name": "Okta, Inc.",
+      "basePrice": 230.47,
+      "baseChg": -0.26,
+      "why": "Yahoo 美股热搜第 3 名，最新 $230.47，当日 -0.26%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "XRP-USD",
-      "name": "XRP USD",
-      "basePrice": 0.82,
-      "baseChg": 5.21,
-      "why": "Yahoo 美股热搜第 4 名，最新 $0.82，当日 +5.21%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "ETH-USD",
+      "name": "Ethereum USD",
+      "basePrice": 1588.14,
+      "baseChg": 1.62,
+      "why": "Yahoo 美股热搜第 4 名，最新 $1588.14，当日 +1.62%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "ONDS",
-      "name": "Ondas Inc",
-      "basePrice": 5.17,
-      "baseChg": 10,
-      "why": "Yahoo 美股热搜第 5 名，最新 $5.17，当日 +10.00%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SOL-USD",
+      "name": "Solana USD",
+      "basePrice": 61.16,
+      "baseChg": -0.26,
+      "why": "Yahoo 美股热搜第 5 名，最新 $61.16，当日 -0.26%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -188,8 +188,8 @@
     },
     {
       "id": "btc",
-      "value": "$49,486",
-      "change": "+5.03%（较前一交易日）"
+      "value": "$50,020",
+      "change": "+1.38%（较前一交易日）"
     }
   ]
 }
