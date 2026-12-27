@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 10:29",
+  "updatedAt": "2026-12-27 09:45",
   "sentiment": {
     "score": 73,
     "label": "贪婪",
@@ -110,39 +110,39 @@
   ],
   "hotStocks": [
     {
-      "code": "BTC-USD",
-      "name": "Bitcoin USD",
-      "basePrice": 50019.76,
-      "baseChg": 1.38,
-      "why": "Yahoo 美股热搜第 1 名，最新 $50019.76，当日 +1.38%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "COIN",
+      "name": "Coinbase",
+      "basePrice": 101.72,
+      "baseChg": 3.55,
+      "why": "Yahoo 美股热搜第 1 名，最新 $101.72，当日 +3.55%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SPCX",
-      "name": "SpaceX",
-      "basePrice": 155.15,
-      "baseChg": 0.16,
-      "why": "Yahoo 美股热搜第 2 名，最新 $155.15，当日 +0.16%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "FDVV",
+      "name": "Fidelity High Dividend ETF",
+      "basePrice": 60.3,
+      "baseChg": 1.11,
+      "why": "Yahoo 美股热搜第 2 名，最新 $60.30，当日 +1.11%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "OKTA",
-      "name": "Okta, Inc.",
-      "basePrice": 230.47,
-      "baseChg": -0.26,
-      "why": "Yahoo 美股热搜第 3 名，最新 $230.47，当日 -0.26%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "MGK",
+      "name": "Vanguard Morningstar Mega Cap G",
+      "basePrice": 85.43,
+      "baseChg": 0.78,
+      "why": "Yahoo 美股热搜第 3 名，最新 $85.43，当日 +0.78%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "ETH-USD",
-      "name": "Ethereum USD",
-      "basePrice": 1588.14,
-      "baseChg": 1.62,
-      "why": "Yahoo 美股热搜第 4 名，最新 $1588.14，当日 +1.62%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "BA",
+      "name": "波音",
+      "basePrice": 162.22,
+      "baseChg": 0.64,
+      "why": "Yahoo 美股热搜第 4 名，最新 $162.22，当日 +0.64%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SOL-USD",
-      "name": "Solana USD",
-      "basePrice": 61.16,
-      "baseChg": -0.26,
-      "why": "Yahoo 美股热搜第 5 名，最新 $61.16，当日 -0.26%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "BRK-B",
+      "name": "Berkshire Hathaway Inc. New",
+      "basePrice": 587.84,
+      "baseChg": 0.41,
+      "why": "Yahoo 美股热搜第 5 名，最新 $587.84，当日 +0.41%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -158,8 +158,8 @@
     },
     {
       "id": "dxy",
-      "value": "106.06",
-      "change": "-0.28%（较前一交易日）"
+      "value": "106.12",
+      "change": "+0.06%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -178,8 +178,8 @@
     },
     {
       "id": "wti",
-      "value": "$80.93",
-      "change": "-0.44%（较前一交易日）"
+      "value": "$80.63",
+      "change": "-0.37%（较前一交易日）"
     },
     {
       "id": "gold",
@@ -188,8 +188,8 @@
     },
     {
       "id": "btc",
-      "value": "$50,020",
-      "change": "+1.38%（较前一交易日）"
+      "value": "$49,232",
+      "change": "-1.48%（较前一交易日）"
     }
   ]
 }
