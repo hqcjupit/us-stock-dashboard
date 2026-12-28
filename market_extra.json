@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 09:45",
+  "updatedAt": "2026-12-28 10:16",
   "sentiment": {
     "score": 73,
     "label": "贪婪",
@@ -110,39 +110,39 @@
   ],
   "hotStocks": [
     {
-      "code": "COIN",
-      "name": "Coinbase",
-      "basePrice": 101.72,
-      "baseChg": 3.55,
-      "why": "Yahoo 美股热搜第 1 名，最新 $101.72，当日 +3.55%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "NVDA",
+      "name": "英伟达",
+      "basePrice": 141.83,
+      "baseChg": 0.72,
+      "why": "Yahoo 美股热搜第 1 名，最新 $141.83，当日 +0.72%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "FDVV",
-      "name": "Fidelity High Dividend ETF",
-      "basePrice": 60.3,
-      "baseChg": 1.11,
-      "why": "Yahoo 美股热搜第 2 名，最新 $60.30，当日 +1.11%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "MU",
+      "name": "美光科技",
+      "basePrice": 760.19,
+      "baseChg": -1.41,
+      "why": "Yahoo 美股热搜第 2 名，最新 $760.19，当日 -1.41%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "MGK",
-      "name": "Vanguard Morningstar Mega Cap G",
-      "basePrice": 85.43,
-      "baseChg": 0.78,
-      "why": "Yahoo 美股热搜第 3 名，最新 $85.43，当日 +0.78%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "basePrice": 160.61,
+      "baseChg": -2.41,
+      "why": "Yahoo 美股热搜第 3 名，最新 $160.61，当日 -2.41%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "BA",
-      "name": "波音",
-      "basePrice": 162.22,
-      "baseChg": 0.64,
-      "why": "Yahoo 美股热搜第 4 名，最新 $162.22，当日 +0.64%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "AMD",
+      "name": "超威半导体",
+      "basePrice": 481.1,
+      "baseChg": -1.34,
+      "why": "Yahoo 美股热搜第 4 名，最新 $481.10，当日 -1.34%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "BRK-B",
-      "name": "Berkshire Hathaway Inc. New",
-      "basePrice": 587.84,
-      "baseChg": 0.41,
-      "why": "Yahoo 美股热搜第 5 名，最新 $587.84，当日 +0.41%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "SPCX",
+      "name": "SpaceX",
+      "basePrice": 155.15,
+      "baseChg": 0.16,
+      "why": "Yahoo 美股热搜第 5 名，最新 $155.15，当日 +0.16%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -158,8 +158,8 @@
     },
     {
       "id": "dxy",
-      "value": "106.12",
-      "change": "+0.06%（较前一交易日）"
+      "value": "106.25",
+      "change": "+0.17%（较前一交易日）"
     },
     {
       "id": "yieldcurve",
@@ -174,22 +174,22 @@
     {
       "id": "cugold",
       "value": "0.00151",
-      "change": "铜 $5.51 / 金 $3647"
+      "change": "铜 $5.47 / 金 $3626"
     },
     {
       "id": "wti",
-      "value": "$80.63",
-      "change": "-0.37%（较前一交易日）"
+      "value": "$80.54",
+      "change": "-0.48%（较前一交易日）"
     },
     {
       "id": "gold",
-      "value": "$3646.70",
-      "change": "+0.78%（较前一交易日）"
+      "value": "$3625.70",
+      "change": "-0.58%（较前一交易日）"
     },
     {
       "id": "btc",
-      "value": "$49,232",
-      "change": "-1.48%（较前一交易日）"
+      "value": "$48,639",
+      "change": "-1.09%（较前一交易日）"
     }
   ]
 }
