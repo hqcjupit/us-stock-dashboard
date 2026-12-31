@@ -1,17 +1,1 @@
-[
-  {
-    "kind": "macro",
-    "title": "FOMC Meeting Minutes",
-    "impact": "High",
-    "ts": 1798657200000,
-    "forecast": "",
-    "previous": "",
-    "source": "ForexFactory 经济日历",
-    "url": "https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes",
-    "zh": "FOMC Meeting Minutes",
-    "why": "政策表态直接关系利率预期；可核对官方声明原文与点阵图，不必提前押方向。",
-    "dateLabel": "12/31",
-    "weekday": "周四",
-    "timeLabel": "03:00"
-  }
-]
+[]
