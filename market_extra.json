@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 10:59",
+  "updatedAt": "2027-01-02 10:47",
   "sentiment": {
     "score": 40,
     "label": "恐惧",
@@ -110,39 +110,39 @@
   ],
   "hotStocks": [
     {
-      "code": "WNW",
-      "name": "Meiwu Technology Company Limite",
-      "basePrice": 5.25,
-      "baseChg": 763.35,
-      "why": "Yahoo 美股热搜第 1 名，最新 $5.25，当日 +763.35%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "BTC-USD",
+      "name": "Bitcoin USD",
+      "basePrice": 47270.3,
+      "baseChg": -4.05,
+      "why": "Yahoo 美股热搜第 1 名，最新 $47270.30，当日 -4.05%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "FCX",
-      "name": "Freeport-McMoRan, Inc.",
-      "basePrice": 56.3,
-      "baseChg": 12.53,
-      "why": "Yahoo 美股热搜第 2 名，最新 $56.30，当日 +12.53%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "USO",
+      "name": "United States Oil Fund",
+      "basePrice": 136.25,
+      "baseChg": 4.56,
+      "why": "Yahoo 美股热搜第 2 名，最新 $136.25，当日 +4.56%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "TGB",
-      "name": "Trekor Metals Limited",
-      "basePrice": 7.19,
-      "baseChg": 24.18,
-      "why": "Yahoo 美股热搜第 3 名，最新 $7.19，当日 +24.18%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "GOLD",
+      "name": "Gold.com, Inc.",
+      "basePrice": 34.54,
+      "baseChg": 0.09,
+      "why": "Yahoo 美股热搜第 3 名，最新 $34.54，当日 +0.09%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "SLS",
-      "name": "SELLAS Life Sciences Group, Inc",
-      "basePrice": 10.24,
-      "baseChg": 7.45,
-      "why": "Yahoo 美股热搜第 4 名，最新 $10.24，当日 +7.45%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "ETH-USD",
+      "name": "Ethereum USD",
+      "basePrice": 1546.22,
+      "baseChg": -2.95,
+      "why": "Yahoo 美股热搜第 4 名，最新 $1546.22，当日 -2.95%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     },
     {
-      "code": "COPR",
-      "name": "Idaho Copper Corporation",
-      "basePrice": 1.55,
-      "baseChg": 153.27,
-      "why": "Yahoo 美股热搜第 5 名，最新 $1.55，当日 +153.27%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
+      "code": "XRP-USD",
+      "name": "XRP USD",
+      "basePrice": 0.72,
+      "baseChg": -2.55,
+      "why": "Yahoo 美股热搜第 5 名，最新 $0.72，当日 -2.55%。可对照上方行业 ETF 涨跌，看热搜个股与板块方向是否同向；本条不含新闻归因。"
     }
   ],
   "metrics": [
@@ -188,8 +188,8 @@
     },
     {
       "id": "btc",
-      "value": "$49,267",
-      "change": "-3.32%（较前一交易日）"
+      "value": "$47,270",
+      "change": "-4.05%（较前一交易日）"
     }
   ]
 }
